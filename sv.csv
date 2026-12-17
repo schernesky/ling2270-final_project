@@ -1,0 +1,4 @@
+SV,Subject,Verb,Observed,Agent
+exist,there,"is,exists",object,existence
+percept,I,"perceive,observe,notice,recognize",object,"perceiver,observer"
+obs,I,"observe,perceive",observed object,observer
